@@ -1,3 +1,4 @@
+```
 ok ive finally worked out desposits
 4:19
 my thinking is since every major exchange was hacked, all wallets must be kept off site in cold storage, no hot wallets
@@ -19,3 +20,4 @@ and reputation
 just like traditional banks used to be
 4:22
 in fact id actually like banks to get in on this!
+```
