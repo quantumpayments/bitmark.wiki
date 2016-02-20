@@ -10,6 +10,6 @@ An insert (non marking) is made of type deposit between the crypto address and t
 
 In theory the funds could then to pooled into the wallet crypto address, but in practice the source addresses do this anyway in the address pool on a typical crypto wallet.
 
-Withdrawals are made periodically off site, by agreement, and will eventually be decentralized.  It is of course possible for OTC withdrawals to happen e.g. Alice pays bob 100k marks and bob verifies that the tx seems legit, and if satisfied, fires up his client and pays alice.  This should be encouraged.  The see the [withdrawals] wiki page will have more details.
+Withdrawals are made periodically off site, by agreement, and will eventually be decentralized.  It is of course possible for OTC withdrawals to happen e.g. Alice pays bob 100k marks and bob verifies that the tx seems legit, and if satisfied, fires up his client and pays alice.  This should be encouraged.  The see the [withdrawals](https://github.com/quantumpayments/bitmark/wiki/Withdrawals) wiki page will have more details.
 
 **All funds are kept in cold storage off site**
