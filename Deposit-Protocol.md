@@ -15,3 +15,5 @@
 **All funds are kept in cold storage off site**
 
 1. Every user has a unique [WebID](http://webid.info/).  This can be a looser form than the official spec, any URI that directly or indirectly denotes a user, to maximize network economics.
+
+2. Given a ledger L, Alice would like to deposit crypto currency into the ledger.
