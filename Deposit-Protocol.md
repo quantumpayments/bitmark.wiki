@@ -13,3 +13,5 @@
 > Withdrawals are made periodically off site, by agreement, and will eventually be decentralized.  It is of course possible for OTC withdrawals to happen e.g. Alice pays bob 100k marks and bob verifies that the tx seems legit, and if satisfied, fires up his client and pays alice.  This should be encouraged.  The see the [withdrawals](https://github.com/quantumpayments/bitmark/wiki/Withdrawals) wiki page will have more details.
 
 **All funds are kept in cold storage off site**
+
+1. Every user has a unique [http://webid.info/](WebID).  This can be a looser form than the official spec, any URI that directly or indirectly denotes a user, to maximize network economics.
