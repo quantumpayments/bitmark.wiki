@@ -1,0 +1,15 @@
+> A user deposits from a webid into a deposit account.
+
+> The derivation of the deposit account is using asymmetric PKI.  
+
+> A triple associating the crypto address with webid is added to the db for convenience, tho it could be derived each time, this will just speed up lookup.
+
+> The wallet software is (optionally) notified when a deposit is made so that it can update balances.
+
+> An insert (non marking) is made of type deposit between the crypto address and the webid balance.  The balance is now available to mark with.
+
+> In theory the funds could then to pooled into the wallet crypto address, but in practice the source addresses do this anyway in the address pool on a typical crypto wallet.
+
+> Withdrawals are made periodically off site, by agreement, and will eventually be decentralized.  It is of course possible for OTC withdrawals to happen e.g. Alice pays bob 100k marks and bob verifies that the tx seems legit, and if satisfied, fires up his client and pays alice.  This should be encouraged.  The see the [withdrawals](https://github.com/quantumpayments/bitmark/wiki/Withdrawals) wiki page will have more details.
+
+**All funds are kept in cold storage off site**
