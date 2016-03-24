@@ -14,4 +14,4 @@
 
 **All funds are kept in cold storage off site**
 
-1. Every user has a unique [http://webid.info/](WebID).  This can be a looser form than the official spec, any URI that directly or indirectly denotes a user, to maximize network economics.
+1. Every user has a unique [WebID](http://webid.info/).  This can be a looser form than the official spec, any URI that directly or indirectly denotes a user, to maximize network economics.
