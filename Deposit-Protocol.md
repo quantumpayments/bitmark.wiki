@@ -18,4 +18,6 @@
 
 2. Given a ledger L, Alice would like to deposit crypto currency into the ledger.
 
-3. The ledger must derive a unique deposit address from W, address(U, L).  
+3. The ledger L must derive a unique deposit address from U, address(U, L) = D.
+
+4. The Ledger L has an RSA key pair and uses the private key to encrypt the WebID, encrypt(U).  A SHA256 can then be taken to normalize the value, SHA256(encrypt(U)).  Finally this can be converted to a crypto currency public key using typical ECC.  ECCPubKey(SHA256(encrypt(U))) = D
